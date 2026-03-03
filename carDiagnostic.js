@@ -84,7 +84,7 @@ function applyTile(tileIcon, tileStatus, tileValue, tileBorder, state, valueText
 }
 
 
-const engineTemp = 95;
+const engineTemp = 88;
 const engineState = getEngineStatus(engineTemp);
 
 applyTile(
@@ -108,7 +108,7 @@ applyTile(
   `${batteryVoltage}V`
 );
 
-const brakesWear = 60;
+const brakesWear = 10;
 const brakesState = getBrakesStatus(brakesWear);
 applyTile(
   brakesIcon,
